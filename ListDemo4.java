@@ -14,7 +14,7 @@ public class ListDemo4 {
         System.out.println("no. of subjects: " + marks.size());
 
         System.out.println("max marks: " + Collections.max(marks));
-        System.out.println("min makrs: " + Collections.min(marks));
+        System.out.println("min marks: " + Collections.min(marks));
 
         Collections.sort(marks);
         System.out.println("After sorting: ");
@@ -24,8 +24,8 @@ public class ListDemo4 {
         int index = Collections.binarySearch(marks, searchFor);
         System.out.println("Found at: " + index);
 
-        ArrayList arrlist = new ArrayList();
-        ArrayList llist = new LinkedList();
+        ArrayList<Integer> arrlist = new ArrayList<>();
+        LinkedList<Integer> llist = new LinkedList<>();
 
         arrlist.add(12);
         llist.add(24);
